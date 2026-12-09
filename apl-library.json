@@ -1,20 +1,20 @@
 {
-  "name": "robotclaw",
-  "package": "robotclaw",
-  "version": "1.0.0",
-  "title": "مكتبة robotclaw — مكتبة robotclaw للغة APL للغة APL",
-  "description": "مكتبة robotclaw للغة APL. كلمات عربية للغة APL تلف حزمة robotclaw.",
-  "entry": "robotclaw_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "robotclaw"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "robotclaw"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-robotclaw"
+ "name": "robotclaw",
+ "package": "robotclaw",
+ "version": "1.0.0",
+ "title": "مكتبة robotclaw للغة APL",
+ "description": "مكتبة robotclaw للغة APL. كلمات عربية للغة APL تلف حزمة robotclaw.",
+ "entry": "robotclaw_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "robotclaw"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "robotclaw"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-robotclaw"
 }
