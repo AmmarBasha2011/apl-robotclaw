@@ -3,7 +3,7 @@
  "package": "robotclaw",
  "version": "1.0.0",
  "title": "مكتبة robotclaw للغة APL",
- "description": "مكتبة robotclaw للغة APL. كلمات عربية للغة APL تلف حزمة robotclaw.",
+ "description": "تشغيل روبوتات حقيقية بأسماء عربية: المفاصل والحركة والتسجيل.",
  "entry": "robotclaw_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
